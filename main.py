@@ -6,7 +6,7 @@ from flask_sqlalchemy import SQLAlchemy
 app = Flask(__name__) # Creates Flask app
 api = Api(app) # Creates API
 app.config['SQLALCHEMY_DATABASE_URI'] = 'mysql://root:123password@localhost:3306/nflstats' # Database connection
-db = SQLAlchemy(app) # Creates MySQL database
+db = SQLAlchemy(app) # Connects MySQL database
 
 # Base URL for API
 BASE = "http://127.0.0.1:5000/"
